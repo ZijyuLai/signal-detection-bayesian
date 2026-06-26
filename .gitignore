@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# IDE & System
+.DS_Store
+.claude/
+
+# Template & temp files
+unpacked_template/
+generate_report.js
+package.json
+package-lock.json
+
+# Reference files (not for submission)
+信号检测与估计 大作业  参考模板(1).docx
+信号检测与估计大作业要求(1).docx
